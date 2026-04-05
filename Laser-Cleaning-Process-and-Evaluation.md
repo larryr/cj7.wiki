@@ -36,10 +36,12 @@ While highly effective for vehicle frames, laser cleaning is a versatile tool us
 
 #### **1. Material Removal and Surface Integrity**
 -   **Laser Cleaning**: Does **not** remove any base metal. It is purely selective. It does not pit or "peen" the metal, which is critical for maintaining original thicknesses on thin or structurally vital frame sections.
+    - *Note: Because laser cleaning does not create a mechanical "anchor profile," a light scuff or chemical etch is recommended before applying high-performance epoxy primers to ensure optimal adhesion.*
 -   **Sandblasting**: Uses abrasive media that physically impacts the surface. This can remove some base metal, especially if the operator is aggressive or using heavy-duty media. It also creates a "profile" (microscopic roughness), which is good for paint adhesion but changes the surface texture.
 
 #### **2. Cleanliness and Environment**
--   **Laser Cleaning**: A "dry" and "green" process. No chemicals, water, or abrasive media are used. There is no mess to clean up inside the frame rails or in the shop.
+-   **Laser Cleaning**: A "dry" and "green" process that eliminates secondary waste (grit/beads). 
+    - *Waste Management*: The vaporized contaminants (rust, lead paint, etc.) are captured as concentrated hazardous particulates in the fume extractor's filters, which must be handled and disposed of according to environmental regulations.
 -   **Sandblasting**: Creates a massive amount of dust and leaves abrasive grit inside every crevice, tube, and box section of a frame. Removing all the sand/grit afterward is a significant labor challenge and can lead to future rust if moisture gets trapped in the remaining grit.
 
 #### **3. Reach and Geometry**
@@ -76,4 +78,3 @@ For a 1986 CJ-7 restoration, laser cleaning is an excellent choice for the exter
 1. **Keyence America**: "Laser Cleaning vs. Sandblasting Comparison."
 2. **Novak Adapt**: Technical evaluations of rust removal in automotive restoration.
 3. **Journal of Laser Applications**: "Surface preparation by laser ablation."
-4. **Laser Cleaning Victoria**: "The Ultimate Guide to Laser Cleaning for Automotive Restoration."
