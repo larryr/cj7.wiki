@@ -27,7 +27,7 @@ This chart compares our 1986 CJ7 restomod build with a stock 2026 Jeep Wrangler 
 | **Sway Bar** | Manual Disconnects | Electronic Disconnect |
 | **Locker(s)** | TBD | Tru-Lok Front & Rear |
 | **Power-to-Weight** | ~0.08 HP/lb | ~0.065 HP/lb |
-| **Weather Resistance** | Aluminum Tub (Option), POR-15/Eastwood Rust Encapsulator | E-coat, Galvanized Steel, Heated Mirrors/Seats (Convenience) |
+| **Weather Resistance** | Aluminum Tub (Opt), Internal Frame Cavity Wax, Fluid Film/Woolwax, Stainless Hardware | E-coat, Galvanized Steel, Heated Mirrors/Seats (Convenience) |
 | **Sound Suppression** | Minimal (Engine/Road Noise), Hard Top (Opt) | Premium Insulation, Hard Top Headliner (Standard/Opt) |
 
 ## Key Differences

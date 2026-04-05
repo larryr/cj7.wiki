@@ -51,7 +51,9 @@
 
 ## Frame
 - Reinforcement as needed
-- Rust/weatherproofing for Northeast conditions
+- Rust/weatherproofing for Northeast conditions:
+  - **Internal Frame Coating**: Apply a creeping cavity wax (e.g., Eastwood Internal Frame Coating or Mopar Cavity Wax) to all interior rails.
+  - **Fluid Film/Woolwax**: Annual application of a non-hardening, lanolin-based oil (sacrificial layer) for winter salt protection.
 - Add support mounts for tow hitch and winch
 - **Finish**:
   - Prime: rust encapsulator
@@ -82,7 +84,12 @@
 
 ## Body / Bumpers
 - Stock CJ7 body
+  - **Aluminum Tub Option**: Highly recommended for absolute rust-free longevity (e.g., Aqualu).
+  - **Sealing**: Use high-quality automotive-grade 2K seam sealer (e.g., 3M or Lord Fusor) on all body joints to prevent water intrusion.
+  - **Wheel Well Protection**: Custom-fabricated or modified heavy-duty plastic inner liners to prevent salt/mud accumulation in body corners.
+  - **Hardware**: Use 304 or 316 Stainless Steel hardware for all external body attachments (hinges, latches, etc.) with anti-seize to prevent galvanic corrosion.
 - Stock bumpers or simple/narrow aftermarket (no flashy styling)
+  - **Coating**: Powder coat with a high-zinc epoxy primer base or hot-dip galvanize (if steel).
 
 ## Dashboard
 - Stock dashboard layout

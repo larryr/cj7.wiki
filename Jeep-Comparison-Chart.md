@@ -27,7 +27,7 @@ This document provides a columnar chart comparing the proposed 1986 Jeep CJ7 Res
 | **Sway Bar** | Manual Disconnects | Front Sway Bar (Non-disconnectable stock) |
 | **Locker(s)** | TBD | Open Differentials (Stock Sahara) |
 | **Power-to-Weight** | ~0.08 HP/lb | ~0.07 HP/lb |
-| **Weather Resistance** | Aluminum Tub (Option), POR-15/Eastwood Rust Encapsulator | E-coat, Galvanized Steel, Underbody Corrosion Protection |
+| **Weather Resistance** | Aluminum Tub (Opt), Internal Frame Cavity Wax, Fluid Film/Woolwax, Stainless Hardware | E-coat, Galvanized Steel, Underbody Corrosion Protection |
 | **Sound Suppression** | Minimal (Engine/Road Noise), Hard Top (Opt) | Full Interior Carpeting, Hard Top Headliner (Opt) |
 
 ---
