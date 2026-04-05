@@ -6,3 +6,4 @@ Welcome to the cj7 wiki!
 - [Gear Ratio Attributes](Gear-Ratio-Attributes)
 - [Gear Ratio Calculations](Gear-Ratio-Calculations)
 - [Jeep Comparison Chart (CJ7 vs. 2014 JK Sahara)](Jeep-Comparison-Chart)
+- [Jeep Comparison Chart (CJ7 vs. 2026 JL Rubicon)](Jeep-Comparison-Rubicon)
