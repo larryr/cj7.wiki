@@ -12,14 +12,21 @@ This chart compares our 1986 CJ7 restomod build with a stock 2026 Jeep Wrangler 
 | **Axles (Front/Rear)** | Dana 30 / Dana 44 (Wide-Track) | Next-Gen Dana 44 / Dana 44 (Wide) |
 | **Axle Gearing** | TBD (Optimized for 80mph) | 4.10:1 (Optional 4.88:1) |
 | **Crawl Ratio** | ~35-45:1 (Depending on gears) | 73:1 (Standard 4.10) / 100:1 (Opt 4.88) |
+| **Curb Weight** | ~2,800 - 3,000 lbs (Target) | ~4,200 - 4,400 lbs |
 | **Wheelbase** | 93.4 in | 96.8 in |
 | **Overall Length** | ~148 in | 166.8 in |
 | **Overall Width** | ~68.5 in | 73.9 in |
-| **Curb Weight** | ~2,800 - 3,000 lbs (Target) | ~4,200 - 4,400 lbs |
-| **Tires** | 33" Diameter | 33" Diameter (BFG KO2) |
+| **Track Width** | ~58.0 in (Wide-track) | ~64.4 in |
 | **Ground Clearance** | ~10-11 in (2.5" Lift) | 10.8 in |
+| **Tire Size** | 33" Diameter | 33" Diameter (BFG KO2) |
+| **Wheels** | 15" Aluminum | 17" Aluminum |
+| **Fuel System** | Electronic Fuel Injection (Sniper) | Sequential Multi-Port Injection |
+| **Brakes** | Power Front Disc / Rear Drum | Power 4-Wheel Disc with ABS/ESC |
+| **Steering** | Power (Potential Electric Assist) | Power (Electric-Hydraulic) |
+| **Suspension** | Leaf Springs (2.5" Lift) | Multi-link Coil Springs |
 | **Sway Bar** | Manual Disconnects | Electronic Disconnect |
 | **Locker(s)** | TBD | Tru-Lok Front & Rear |
+| **Power-to-Weight** | ~0.08 HP/lb | ~0.065 HP/lb |
 
 ## Key Differences
 

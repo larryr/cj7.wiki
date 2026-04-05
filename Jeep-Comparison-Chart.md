@@ -9,7 +9,10 @@ This document provides a columnar chart comparing the proposed 1986 Jeep CJ7 Res
 | **Torque** | 280-320 lb-ft | 260 lb-ft |
 | **Transmission** | Novak AX15/NV3550 5-speed Manual | 6-speed NSG370 Manual |
 | **Transfer Case** | Dana 300 (Twin-stick capable) | NV241 Command-Trac |
-| **Curb Weight** | ~2,850 - 3,050 lbs | ~4,000 - 4,100 lbs |
+| **Axles (Front/Rear)** | Dana 30 / Dana 44 (Wide-Track) | Dana 30 / Next-Gen Dana 44 |
+| **Axle Gearing** | TBD (Optimized for 80mph) | 3.21:1 (Stock Sahara Standard) |
+| **Crawl Ratio** | ~35-45:1 (Depending on gears) | ~38-48:1 (Depending on gears) |
+| **Curb Weight** | ~2,850 - 3,050 lbs | ~3,880 - 4,100 lbs |
 | **Wheelbase** | 93.4 inches | 95.4 inches |
 | **Overall Length** | ~153.2 inches | 164.2 inches |
 | **Overall Width** | ~68.5 inches | 73.9 inches |
@@ -21,6 +24,8 @@ This document provides a columnar chart comparing the proposed 1986 Jeep CJ7 Res
 | **Brakes** | Power Front Disc / Rear Drum | Power 4-Wheel Disc with ABS/ESC |
 | **Steering** | Power (Potential Electric Assist) | Power (Hydraulic) |
 | **Suspension** | Leaf Springs (2.5" Lift) | Multi-link Coil Springs |
+| **Sway Bar** | Manual Disconnects | Front Sway Bar (Non-disconnectable stock) |
+| **Locker(s)** | TBD | Open Differentials (Stock Sahara) |
 | **Power-to-Weight** | ~0.08 HP/lb | ~0.07 HP/lb |
 
 ---
