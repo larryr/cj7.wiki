@@ -5,7 +5,9 @@ This document provides a comprehensive overview of the factory standard features
 ---
 
 ### **Overview**
-The 1986 model year marked the final year of production for the legendary Jeep CJ-7, an icon of American off-road history. It was characterized by its 93.4-inch wheelbase, part-time 4WD system, and the introduction of the Dana 44 rear axle in late-year production units.
+The 1986 model year marked the final year of production for the legendary Jeep CJ-7, an icon of American off-road history. 
+It was characterized by its 93.4-inch wheelbase, part-time 4WD system, and the introduction of the Dana 44 rear axle 
+in late-year production units.
 
 ### **Standard Features (Base Model)**
 
@@ -98,7 +100,7 @@ The top-tier "luxury" trim for the CJ-7.
 ---
 
 ### **Component History & Context (1976–1986)**
-The user's provided notes on historical CJ-7 components help contextualize the 1986 model year within the decade-long production run.
+The notes on historical CJ-7 components help contextualize the 1986 model year within the decade-long production run.
 
 #### **Engines**
 - **150 cu in (2.5 L) AMC I4**: (1984–1986) - 105 hp / 132 lb-ft.

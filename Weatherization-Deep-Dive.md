@@ -1,12 +1,14 @@
 # CJ7 Weatherization Deep Dive: Northeast Strategy
 
-This document provides a detailed, chronological breakdown of the weatherization and corrosion protection strategy for the 1986 CJ7 Restomod, specifically tailored for Northeast winters and road salt.
+This document provides a detailed, chronological breakdown of the weatherization and corrosion protection strategy 
+for the 1986 CJ7 Restomod, specifically tailored for Northeast winters and road salt.
 
 ---
 
 ## 1. Frame Protection (Original Steel)
 
-The acquired original 1986 frame is the most critical area for rust prevention. A "multi-layer" approach is used: internal coating + external barrier + sacrificial layer.
+The acquired original 1986 frame is the most critical area for rust prevention. A "multi-layer" approach is used: internal 
+coating + external barrier + sacrificial layer.
 
 ### A. Internal Frame Coating (The "What")
 - **Product**: Eastwood Internal Frame Coating (with 24" nozzle) or Mopar Cavity Wax.
