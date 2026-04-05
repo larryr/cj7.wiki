@@ -45,7 +45,7 @@ The AMC 304 V8 is a significant weight contributor at the front.
 *   **1-Piece Axle Shafts**: While slightly heavier than 2-piece, they provide essential reliability and are a "net-neutral" weight move for the strength gained.
 
 ### 3. Body & Protection
-*   **Aluminum Tub**: A full aluminum tub (e.g., Aqualu) can save **~150-200 lbs** over a steel tub and provides superior rust resistance (crucial for Northeast weather).
+*   **Rust Protection Strategy**: Focus on the acquired original steel tub and frame. While a steel tub is heavier than aluminum (~350-400 lbs vs ~150-200 lbs), the focus is on extreme preservation using 2K sealers and internal cavity waxes.
 *   **Bumpers**: Simple, narrow-width steel or aluminum bumpers can save **~30-50 lbs** compared to heavy, wide, full-coverage aftermarket steel bumpers.
 *   **Synthetic Winch Rope**: Saves **~20 lbs** over steel cable and is safer to handle.
 
@@ -61,8 +61,7 @@ The AMC 304 V8 is a significant weight contributor at the front.
 | **Alum. Heads/Intake** | ~75 | Moderate |
 | **Alum. Wheels** | ~50 | Low |
 | **Dana 44 Rear Axle** | ~20 | Moderate |
-| **Alum. Tub** | ~175 | High |
 | **Synthetic Winch Line**| ~20 | Low |
-| **Total Potential** | **~340 lbs** | |
+| **Total Potential** | **~165 lbs** | |
 
-Reducing the vehicle weight by **~300+ lbs** would significantly help in achieving our goal of a performant, reliable restomod that is capable on both highways and trails.
+Reducing the vehicle weight by **~150+ lbs** would help in achieving our goal of a performant, reliable restomod that is capable on both highways and trails.

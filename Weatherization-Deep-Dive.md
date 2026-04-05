@@ -4,9 +4,9 @@ This document provides a detailed, chronological breakdown of the weatherization
 
 ---
 
-## 1. Frame Protection (Chassis)
+## 1. Frame Protection (Original Steel)
 
-The frame is the most critical area for rust prevention. A "multi-layer" approach is used: internal coating + external barrier + sacrificial layer.
+The acquired original 1986 frame is the most critical area for rust prevention. A "multi-layer" approach is used: internal coating + external barrier + sacrificial layer.
 
 ### A. Internal Frame Coating (The "What")
 - **Product**: Eastwood Internal Frame Coating (with 24" nozzle) or Mopar Cavity Wax.
@@ -28,13 +28,14 @@ The frame is the most critical area for rust prevention. A "multi-layer" approac
 
 ---
 
-## 2. Body & Tub Protection
+## 2. Body Protection (Original Steel Tub)
 
-### A. Aluminum Tub (The "What")
-- **Product**: Aqualu or similar high-grade aluminum replacement tub.
-- **Why**: Eliminates the possibility of iron-oxide rust entirely. 
-- **When (Build Phase)**: **Body Mock-up stage**.
-- **Note**: Aluminum is prone to *galvanic corrosion* when in contact with steel.
+The original 1986 CJ7 steel tub (acquired) requires meticulous preparation to survive Northeast conditions.
+
+### A. Surface Preparation (The "What")
+- **Process**: Media blasting or chemical dipping to reveal all hidden rust.
+- **Metal Work**: Cut out any rot and weld in new 18-gauge cold-rolled steel. 
+- **Primer**: High-quality Epoxy Primer (e.g., PPG DPLF or Eastwood Epoxy Primer) is mandatory as the first layer on bare steel.
 
 ### B. Seam Sealing (The "What")
 - **Product**: 1K or 2K Polyurethane Seam Sealer (e.g., 3M #08300 or Lord Fusor).
@@ -51,9 +52,21 @@ The frame is the most critical area for rust prevention. A "multi-layer" approac
 - **When (Build Phase)**: **Final Assembly**.
 - **How**: Coat every thread of every stainless bolt in nickel anti-seize or Tef-Gel to create a dielectric barrier between the different metals.
 
+## 3. Hard Top Refinement
+
+### A. Seals & Weatherstripping
+- **Product**: Full replacement kit (Omix/Crown or Fairchild) including rear window and door seals.
+- **Why**: Prevents water intrusion and reduces wind noise at 80 mph.
+- **When (Build Phase)**: **Post-Paint Assembly**.
+
+### B. Insulation & Sound Suppression
+- **Product**: Thermal/Sound deadening panels (e.g., Boom Mat, Dynamat, or custom-cut headliner).
+- **Why**: Mimics modern Jeep Rubicon cabin quietness and improves heater/AC efficiency.
+- **When (Build Phase)**: **Post-Paint Assembly**.
+
 ---
 
-## 3. Underbody & Maintenance
+## 4. Underbody & Maintenance
 
 ### A. Wheel Well Liners (The "What")
 - **Product**: Custom-trimmed heavy-duty HDPE plastic or modified modern JK/JL inner liners.
@@ -75,9 +88,9 @@ The frame is the most critical area for rust prevention. A "multi-layer" approac
 | Build Phase | Weatherization Task |
 | :--- | :--- |
 | **1. Tear Down** | Degrease and pressure wash internal frame rails while bare. |
-| **2. Metal Prep** | Sandblast frame and body. Apply Phosphoric Acid etch. |
+| **2. Metal Prep** | Blast frame/body. Weld in repair panels. Apply Epoxy Primer. |
 | **3. Bare Frame** | Internal Frame Coating (Eastwood) + POR-15/Chassis Black. |
-| **4. Body Prep** | Prime body panels. Apply Polyurethane Seam Sealer over primer. |
-| **5. Assembly** | Use anti-seize on all stainless hardware. Install plastic liners. |
+| **4. Body Prep** | Apply Polyurethane Seam Sealer over Epoxy Primer. Paint. |
+| **5. Assembly** | Use anti-seize. Install liners and Hard Top insulation/seals. |
 | **6. Post-Build** | Full undercarriage application of Fluid Film/Woolwax. |
 | **7. Annual** | Inspect and touch up Fluid Film/Woolwax before winter. |
