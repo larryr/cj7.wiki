@@ -44,6 +44,23 @@ Using the targets:
     - At 80 mph with a 0.73 OD (typical for AX15), the RPM would be approximately **2215 RPM**. 
     - This allows for much better low-end torque while easily achieving the highway cruising goal.
 
+---
+
+### Stock Transmission Evaluation (1986 CJ7)
+
+#### Option 3: Stock 4-speed (T-176 / T-4)
+- **Ratio (4th Gear):** 1:1
+- **Evaluation:** Identical to the T18 for highway cruising. 
+- **Impact:** To hit 2200 RPM at 80 mph, you would need **2.73 axle gears**. 
+- **Verdict:** Highly discouraged for 33" tires. The Jeep would feel "sluggish" off the line and struggle on any highway incline. The T-4 is also too light-duty for a V8.
+
+#### Option 4: Stock 5-speed (T-5)
+- **Ratio (5th Gear):** 0.86:1
+- **Evaluation:** 
+  - `G = (2200 × 33) / (80 × 336 × 0.86) ≈ 3.14`
+- **Impact:** With 3.31 or 3.54 axle gears, you could get close to the target RPM. 
+- **Verdict:** A better option than the 4-speeds, but the T-5 is notorious for failing behind V8 torque. It is a "light-duty" unit and not recommended for this build.
+
 ### Final Suggestion
 
 For the best balance of off-road capability (low-range crawling) and the 80 mph cruise goal:

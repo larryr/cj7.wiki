@@ -8,7 +8,10 @@ To determine the ideal axle gear ratios for the 1986 Jeep CJ-7 build, the follow
 
 ### 2. Target Engine RPM (N)
 *   **Defined Value:** 2100–2200 RPM.
-*   **Impact:** This is the "sweet spot" for the AMC 304 V8. With the **Holley Sniper EFI**, this RPM range is ideal for fuel efficiency and maintaining enough torque to overcome wind resistance at 80 mph.
+*   **Impact:** This is your "sweet spot" for the AMC 304 V8. 
+    *   **Verification:** Technical analysis and enthusiast data confirm that 2100–2200 RPM is an optimal cruising range. Factory torque for the 304 typically peaks between **2000 and 2500 RPM** (e.g., 1976 models peak at 2200 RPM). Cruising near the torque peak ensures the engine has sufficient mechanical advantage to maintain speed on highway grades without downshifting.
+    *   **EFI Stability:** Since you are using a **Holley Sniper EFI**, this RPM range provides high manifold vacuum and stable data signals for the ECU, which typically enables its "closed loop" learning and cruise timing maps most effectively above 2000 RPM.
+    *   **Safety & Longevity:** The AMC 304 is mechanically capable of sustained 3000+ RPM. Running at 2100–2200 RPM significantly reduces friction, heat, and internal wear compared to stock gearing (which often ran 3000+ RPM at 65 mph), making it very safe for long-distance travel.
 
 ### 3. Tire Diameter (D)
 *   **Defined Value:** 33 inches.

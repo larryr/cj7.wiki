@@ -24,10 +24,13 @@
   - Brackets → Black
 
 ### Transmission / Transfer Case / Axles
-- **Transmission**: 
-  - 4spd (Desire T18 -- well regarded; not standard 1986)  
-  - Option: Novak aftermarket 5-speed  
-  - Rebuild plan: new synchros, bearings, input shaft (IronJockey/Novak kit ~$450)
+- **Transmission Options**:
+  - **Stock 4-speed (T-176)**: Medium-duty, 3.52:1 1st gear. Standard in 1980-1986. Stronger than T-4. 
+  - **Stock 4-speed (T-4)**: Light-duty, 4.03:1 1st gear. Standard in 1982-1986 behind I4/I6. Not recommended for V8.
+  - **Stock 5-speed (T-5)**: Light-duty, 4.03:1 1st gear, 0.86:1 Overdrive. Standard in 1982-1986. 
+  - **Desired (T-18)**: Heavy-duty 4-speed, 6.32:1 "Granny Low". Not standard in 1986, requires adapter or Ford donor.
+  - **Novak Aftermarket 5-speed (AX15/NV3550)**: Typically 0.70 - 0.79 overdrive. Modern, strong, best for 80 mph goals.
+- **Rebuild plan**: new synchros, bearings, input shaft (IronJockey/Novak kit ~$450)
 - **Clutch**: Centerforce dual-friction 11" (rated 350+ lb-ft, ~$480) ?
 - **Transfer Case**: Dana 300 (standard 1986)
 - **Axles**: 
