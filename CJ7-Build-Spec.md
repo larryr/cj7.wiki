@@ -5,7 +5,8 @@
   - reliable up to 80 mph highway cruise at reasonable RPM (~2100-2200 RPM)
   - light trail 
 - Reliable, performant restomod with classic appearance
-- Northeast weather/rust resistance
+- Northeast weather/rust resistance:
+  - [CJ7 Weatherization Deep Dive](Weatherization-Deep-Dive)
 - Balance off-road capability with improved road manners
 
 ## Engine / Propulsion
