@@ -18,11 +18,16 @@
 - **Fuel System**: Holley Sniper EFI
 - **Exhaust**: Upgrade for noise/performance (dual exhaust option? )
 - **Cooling**: Aluminum radiator + electric fans
-- **Paint**:
-  - Engine block, intake manifold, timing cover, oil pan → AMC Engine Blue (Dupont code 73R87)
-  - Valve covers → Red semi-gloss (code 67R106 or PPG #71394)
-  - Exhaust manifold → High-temp black ceramic
-  - Brackets → Black
+- **Paint (Authenticity Guide)**:
+  - **Engine Block & Heads**: AMC Engine Blue (1973–1981 authentic). Dupont 73R87 / Ditzler 14688. 
+    - *Note: By 1986, Jeep engines (2.5L/4.2L) were typically painted Black, but the 304 V8 is authentic in Blue.*
+  - **Intake Manifold**: AMC Engine Blue (if stock cast iron) or Natural Aluminum (if Edelbrock upgrade).
+  - **Valve Covers**: AMC Engine Blue (1974+ authentic) or Rampart Red (semi-gloss, 1971–1973 authentic). 
+    - *Choice: AMC Engine Blue is most correct for a "late period" 304 V8.*
+  - **Oil Pan & Timing Cover**: AMC Engine Blue.
+  - **Exhaust Manifold**: High-temp Cast Iron Gray or Black ceramic (Factory was bare cast iron, quickly becoming rust-colored).
+  - **Brackets & Pulley**: Semi-gloss Black.
+  - **Air Cleaner**: Semi-gloss Black.
 
 ### Transmission / Transfer Case / Axles
 - **Transmission Options**:
@@ -43,12 +48,13 @@
 - **Gearing**: Re-gear axles for target speed/performance balance. 
     - [Gear Ratio Attributes](Gear-Ratio-Attributes)
     - [Gear Ratio Calculations and Recommendations](Gear-Ratio-Calculations)
-- **Paint**:
-  - Bellhousing → Satin black high-temp
-  - Transmission → Cast-iron gray + clear coat
-  - Transfer case → Satin black
-  - Axles → Natural metal + clear coat
-  - Driveshaft → Satin black
+- **Paint / Finish (Authenticity Guide)**:
+  - **Bellhousing**: Natural Aluminum (standard) or Satin Black (restoration protection).
+  - **Transmission (T-176)**: Natural Aluminum case (Standard).
+  - **Transfer Case (Dana 300)**: Natural Cast Iron (Standard) or Satin Black (restoration protection).
+  - **Axles**: Semi-gloss Black (Standard factory finish) or Natural metal + clear (restomod look).
+  - **Driveshafts**: Semi-gloss Black (with authentic yellow/white stencil markings if doing a high-end restoration).
+  - **Frame**: Semi-gloss or Satin Black.
 
 ## Frame (Acquired Original 1986)
 - Reinforcement as needed

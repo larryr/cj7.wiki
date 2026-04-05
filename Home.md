@@ -8,4 +8,5 @@ Welcome to the cj7 wiki!
 - [Gear Ratio Calculations](Gear-Ratio-Calculations)
 - [Jeep Comparison Chart (CJ7 vs. 2014 JK Sahara)](Jeep-Comparison-Chart)
 - [Jeep Comparison Chart (CJ7 vs. 2026 JL Rubicon)](Jeep-Comparison-Rubicon)
+- [Laser Cleaning Process and Evaluation](Laser-Cleaning-Process-and-Evaluation)
 - [Reference: 1986 Jeep CJ-7 Stock Features / Options](reference-1986-Jeep-CJ-7-Stock-features-options)

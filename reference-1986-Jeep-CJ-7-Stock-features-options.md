@@ -126,6 +126,11 @@ The user's provided notes on historical CJ-7 components help contextualize the 1
 - **Dana 300**: (1980–1986) - Part-time.
 - **Borg-Warner Quadra-Trac #1339**: (1976–1979) - Full-time.
 
+#### **Drivetrain & Paint**
+- **Axle Finish**: Factory axles were painted semi-gloss black.
+- **Engine Finish**: For 1986, the 2.5L and 4.2L engines were painted black. Earlier AMC V8s (1973–1981) were AMC Engine Blue.
+- **Driveshafts**: Painted semi-gloss black, often featuring color-coded stencil markings for assembly line identification.
+
 #### **Axles**
 - **Dana 30 Front**: (1976–1986).
 - **2-Piece AMC 20 Rear**: (1976–1986).
