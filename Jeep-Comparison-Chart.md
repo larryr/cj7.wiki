@@ -27,6 +27,8 @@ This document provides a columnar chart comparing the proposed 1986 Jeep CJ7 Res
 | **Sway Bar** | Manual Disconnects | Front Sway Bar (Non-disconnectable stock) |
 | **Locker(s)** | TBD | Open Differentials (Stock Sahara) |
 | **Power-to-Weight** | ~0.08 HP/lb | ~0.07 HP/lb |
+| **Weather Resistance** | Aluminum Tub (Option), POR-15/Eastwood Rust Encapsulator | E-coat, Galvanized Steel, Underbody Corrosion Protection |
+| **Sound Suppression** | Minimal (Engine/Road Noise), Hard Top (Opt) | Full Interior Carpeting, Hard Top Headliner (Opt) |
 
 ---
 
@@ -35,7 +37,8 @@ This document provides a columnar chart comparing the proposed 1986 Jeep CJ7 Res
 1.  **Weight & Agility**: The CJ7 restomod is approximately **1,000 lbs lighter** than the 2014 JK Sahara. Even with slightly less peak horsepower, the power-to-weight ratio favors the CJ7, offering a more nimble and responsive driving experience.
 2.  **Engine Character**: The AMC 304 V8 provides significantly more low-end torque (up to 320 lb-ft) compared to the Pentastar V6 (260 lb-ft), which peaks much higher in the RPM range. The EFI upgrade ensures modern reliability.
 3.  **Modern Comfort vs. Classic Feel**: While the JK Sahara offers superior road manners, safety (ABS/ESC), and interior volume, the CJ7 restomod focuses on a "pure" Jeep experience with a heavy-duty drivetrain and updated components to make it a viable daily driver at 80 mph.
-4.  **Tires and Clearance**: The 33" tires and 2.5" lift on the CJ7 provide a slight edge in ground clearance and approach/departure angles over the stock Sahara setup.
+4.  **Weather and Sound**: The 2014 Sahara provides a significantly quieter and more weather-sealed environment from the factory. The CJ7 restomod aims to bridge this gap with modern rust-proofing and an optional aluminum tub, but will remain a louder, more "open" mechanical experience.
+5.  **Tires and Clearance**: The 33" tires and 2.5" lift on the CJ7 provide a slight edge in ground clearance and approach/departure angles over the stock Sahara setup.
 
 ---
 [Back to Home](Home) | [Compare with 2026 Rubicon](Jeep-Comparison-Rubicon)

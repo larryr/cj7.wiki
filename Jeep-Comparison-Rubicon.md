@@ -27,12 +27,15 @@ This chart compares our 1986 CJ7 restomod build with a stock 2026 Jeep Wrangler 
 | **Sway Bar** | Manual Disconnects | Electronic Disconnect |
 | **Locker(s)** | TBD | Tru-Lok Front & Rear |
 | **Power-to-Weight** | ~0.08 HP/lb | ~0.065 HP/lb |
+| **Weather Resistance** | Aluminum Tub (Option), POR-15/Eastwood Rust Encapsulator | E-coat, Galvanized Steel, Heated Mirrors/Seats (Convenience) |
+| **Sound Suppression** | Minimal (Engine/Road Noise), Hard Top (Opt) | Premium Insulation, Hard Top Headliner (Standard/Opt) |
 
 ## Key Differences
 
 *   **Weight**: The CJ7 is significantly lighter (over 1,000 lbs difference), which benefits its power-to-weight ratio even with the older V8 engine.
 *   **Dimensions**: The 2026 Rubicon is much wider and longer, providing better stability but potentially less agility on extremely tight trails.
 *   **Drivetrain**: The Rubicon comes standard with a 4:1 transfer case and dual lockers, which are massive advantages for technical rock crawling right off the showroom floor.
+*   **Weather and Sound**: The 2026 Rubicon represents the pinnacle of factory-available refinement in a 2-door Wrangler, with comprehensive weather sealing and modern insulation. The CJ7 restomod focuses on specialized rust protection (Eastwood/POR-15) for Northeast longevity, prioritizing durability over modern creature comforts and absolute cabin quietness.
 *   **Technology**: The 2026 Rubicon includes modern safety features, fuel injection management, and electronic aids that the CJ7 lacks, though the Holley Sniper EFI brings the CJ7 closer in terms of reliability.
 
 ---
