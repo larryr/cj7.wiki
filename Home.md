@@ -5,3 +5,4 @@ Welcome to the cj7 wiki!
 - [CJ7 Weight Specifications](CJ7-Weight-Specifications)
 - [Gear Ratio Attributes](Gear-Ratio-Attributes)
 - [Gear Ratio Calculations](Gear-Ratio-Calculations)
+- [Jeep Comparison Chart (CJ7 vs. 2014 JK Sahara)](Jeep-Comparison-Chart)
