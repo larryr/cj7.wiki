@@ -36,7 +36,9 @@
   - Heavy-duty spec  
   - 1-piece shafts  
   - Wide-track (post-’82 CJ7 style – same frame width)
-- **Gearing**: Re-gear axles for target speed/performance balance
+- **Gearing**: Re-gear axles for target speed/performance balance. 
+    - [Gear Ratio Attributes](Gear-Ratio-Attributes)
+    - [Gear Ratio Calculations and Recommendations](Gear-Ratio-Calculations)
 - **Paint**:
   - Bellhousing → Satin black high-temp
   - Transmission → Cast-iron gray + clear coat
